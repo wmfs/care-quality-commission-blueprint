@@ -7,10 +7,6 @@
   "type": "AdaptiveCard",
   "body": [
     {
-      "type": "Jumbotron",
-      "title": "Refresh CQC Data via ODS File"
-    },
-    {
       "type": "Container",
       "color": "warning",
       "spacing": "small",
