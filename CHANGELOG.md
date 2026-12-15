@@ -1,3 +1,28 @@
+## [1.21.0](https://github.com/wmfs/care-quality-commission-blueprint/compare/v1.20.0...v1.21.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#1189](https://github.com/wmfs/care-quality-commission-blueprint/issues/1189)) ([b6ead37](https://github.com/wmfs/care-quality-commission-blueprint/commit/b6ead374af3f40e55c465aceb78106ee4b588fb8))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1177](https://github.com/wmfs/care-quality-commission-blueprint/issues/1177)) ([4cfedb4](https://github.com/wmfs/care-quality-commission-blueprint/commit/4cfedb433349782362483c8371238acd443c3383))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1179](https://github.com/wmfs/care-quality-commission-blueprint/issues/1179)) ([1487a92](https://github.com/wmfs/care-quality-commission-blueprint/commit/1487a92956436ce1e78413eedb82460478236549))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1180](https://github.com/wmfs/care-quality-commission-blueprint/issues/1180)) ([cb7eac8](https://github.com/wmfs/care-quality-commission-blueprint/commit/cb7eac80679b913ec96fd45d4065ba1673832dfc))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#1178](https://github.com/wmfs/care-quality-commission-blueprint/issues/1178)) ([9038277](https://github.com/wmfs/care-quality-commission-blueprint/commit/90382772291c81e55e4b557f2af5d595531b1129))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#1185](https://github.com/wmfs/care-quality-commission-blueprint/issues/1185)) ([4f9fe24](https://github.com/wmfs/care-quality-commission-blueprint/commit/4f9fe24fda470a0f8bef60b78dcec82b498cc119))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.58.0 ([#1177](https://github.com/wmfs/care-quality-commission-blueprint/issues/1177)) ([1527851](https://github.com/wmfs/care-quality-commission-blueprint/commit/1527851a2c1682c9a6d58c6a03cd330ec5182b57))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#1181](https://github.com/wmfs/care-quality-commission-blueprint/issues/1181)) ([58be90a](https://github.com/wmfs/care-quality-commission-blueprint/commit/58be90ac308e652b6a549f4474980e47e31d5a2a))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#1183](https://github.com/wmfs/care-quality-commission-blueprint/issues/1183)) ([8a1b956](https://github.com/wmfs/care-quality-commission-blueprint/commit/8a1b956428fdf1f21e19b6ef8f0e19cf6197ae07))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#1186](https://github.com/wmfs/care-quality-commission-blueprint/issues/1186)) ([a5c718a](https://github.com/wmfs/care-quality-commission-blueprint/commit/a5c718a111b93461bf913bf056561a8f25845360))
+* **deps-dev:** update dependency semantic-release to v26 ([#1187](https://github.com/wmfs/care-quality-commission-blueprint/issues/1187)) ([1e63bbc](https://github.com/wmfs/care-quality-commission-blueprint/commit/1e63bbc94bd535d639db78d8365a6af46a264624))
+* **deps-dev:** update devdependencies (non-major) ([#1188](https://github.com/wmfs/care-quality-commission-blueprint/issues/1188)) ([eaa013c](https://github.com/wmfs/care-quality-commission-blueprint/commit/eaa013cb2466627d20f16bf28847f2fd7e450902))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([a5de8a9](https://github.com/wmfs/care-quality-commission-blueprint/commit/a5de8a9b545ed67a9001bd6afa1ec652ce00bff3))
+* use wmfs/tymly-ci@1 [sc-34622] ([#1184](https://github.com/wmfs/care-quality-commission-blueprint/issues/1184)) ([9c02477](https://github.com/wmfs/care-quality-commission-blueprint/commit/9c02477d2842cec41572e05081ab5958153a4b21))
+
 ## [1.20.0](https://github.com/wmfs/care-quality-commission-blueprint/compare/v1.19.0...v1.20.0) (2026-11-06)
 
 ### Build system dependencies :hammer:
