@@ -1,3 +1,16 @@
+## [1.21.1](https://github.com/wmfs/care-quality-commission-blueprint/compare/v1.21.0...v1.21.1) (2026-12-30)
+
+### Bug Fix(es) :bug:
+
+* [sc-35481] Banner link matches the text around it ([#1194](https://github.com/wmfs/care-quality-commission-blueprint/issues/1194)) ([3a9cd5e](https://github.com/wmfs/care-quality-commission-blueprint/commit/3a9cd5ef96e57145b3129fd4a937467a999b7a00))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1192](https://github.com/wmfs/care-quality-commission-blueprint/issues/1192)) ([67d78fc](https://github.com/wmfs/care-quality-commission-blueprint/commit/67d78fcc66120dcc9d1a2ba440f6316bf91f316d))
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#1191](https://github.com/wmfs/care-quality-commission-blueprint/issues/1191)) ([84435a9](https://github.com/wmfs/care-quality-commission-blueprint/commit/84435a9cdfc69fdab01e7340b789f6954aa6a1e2))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.59.0 ([#1190](https://github.com/wmfs/care-quality-commission-blueprint/issues/1190)) ([a8732ee](https://github.com/wmfs/care-quality-commission-blueprint/commit/a8732eeab6ffbca1d9c34df12444e5a9d8c30666))
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#1193](https://github.com/wmfs/care-quality-commission-blueprint/issues/1193)) ([e4436b8](https://github.com/wmfs/care-quality-commission-blueprint/commit/e4436b89bd5e6e04113f063595fbbdfc7b73652f))
+
 ## [1.21.0](https://github.com/wmfs/care-quality-commission-blueprint/compare/v1.20.0...v1.21.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
